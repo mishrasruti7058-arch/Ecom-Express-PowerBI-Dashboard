@@ -24,14 +24,41 @@ Based on the dashboard visualizations, several critical business insights can be
 *(Note: Below are the core DAX measures created to build the KPI cards in this dashboard)*
 
 **1. Total Revenue**
-```dax
+` ` `dax
 Total Revenue = SUM(Sales_Data[Revenue])
+` ` `
+
+**2. Total Orders**
+` ` `dax
 Total Orders = DISTINCTCOUNT(Sales_Data[OrderID])
+` ` `
+
+**3. Average Order Value (AOV)**
+` ` `dax
 Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
+` ` `
+
+**4. Lost Revenue (Cancellations)**
+` ` `dax
 Lost Rev Cancellation = CALCULATE(SUM(Sales_Data[Revenue]), Sales_Data[OrderStatus] = "Cancelled")
+` ` `
+
+**5. Cancellation Rate**
+` ` `dax
 Cancellation Rate = 
 DIVIDE(
     CALCULATE(COUNT(Sales_Data[OrderID]), Sales_Data[OrderStatus] = "Cancelled"),
     [Total Orders],
     0
 )
+` ` `
+
+## ⚙️ Features & Interactivity
+*   **Dynamic Slicers:** Users can filter the entire dashboard by specific product categories (Accessory, Cable, Charger, Headphones, Laptop, Mobile, Mouse, Speaker, Tablet) using the top navigation bar.
+*   **Time Intelligence:** A date slider allows users to drill down into specific date ranges within the 2024 calendar year.
+*   **Cross-Filtering:** Selecting a specific state or product dynamically updates the KPI cards to reflect localized data.
+
+## 🚀 How to Use This Repository
+1. Download the `.pbix` file from this repository.
+2. Open the file in **Power BI Desktop**.
+3. Interact with the slicers and charts to explore the data.
