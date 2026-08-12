@@ -2,7 +2,7 @@
 Power BI dashboard analyzing e-commerce sales, revenue trends, and cancellation rates.
 # Ecom Express - Power BI Sales & Revenue Dashboard
 
-## 📌 Project Overview
+## Project Overview
 This project is an interactive Power BI dashboard designed for an e-commerce platform, "Ecom Express." The dashboard analyzes high-level sales metrics, product category performance, regional revenue distribution, and tracks a critical business issue: revenue lost to order cancellations. 
 
 The dataset covers transactions from **January 1, 2024, to November 6, 2024**.
@@ -20,7 +20,7 @@ Based on the dashboard visualizations, several critical business insights can be
 *   **Regional Dominance:** The western and northern regions of India dominate sales, with **Maharashtra, Gujarat, and Rajasthan** being the top three states for revenue.
 *   **Concerning Q4 Trend:** The Revenue by Year and Quarter chart shows a relatively stable performance from Jan to Jul 2024 (averaging ~$0.37bn), but indicates a **severe drop towards October 2024** ($0.14bn). 
 
-## 🛠️ Data Modeling & DAX Calculations
+## Data Modeling & DAX Calculations
 *(Note: Below are the core DAX measures created to build the KPI cards in this dashboard)*
 
 **1. Total Revenue**
@@ -53,12 +53,12 @@ DIVIDE(
 )
 ` ` `
 
-## ⚙️ Features & Interactivity
+## Features & Interactivity
 *   **Dynamic Slicers:** Users can filter the entire dashboard by specific product categories (Accessory, Cable, Charger, Headphones, Laptop, Mobile, Mouse, Speaker, Tablet) using the top navigation bar.
 *   **Time Intelligence:** A date slider allows users to drill down into specific date ranges within the 2024 calendar year.
 *   **Cross-Filtering:** Selecting a specific state or product dynamically updates the KPI cards to reflect localized data.
 
-## 🚀 How to Use This Repository
+##  How to Use This Repository
 1. Download the `.pbix` file from this repository.
 2. Open the file in **Power BI Desktop**.
 3. Interact with the slicers and charts to explore the data.
